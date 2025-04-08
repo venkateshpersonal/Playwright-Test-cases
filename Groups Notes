@@ -1,0 +1,21 @@
+
+
+//configuration to use groups to run  test cases for specific groups:--
+
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  
+  <groups>
+  <run>
+  <include name="Sanity"></include>
+  </run></groups>
+    <classes>
+      <class name="Work_Order_Test.WO_Testcases"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
