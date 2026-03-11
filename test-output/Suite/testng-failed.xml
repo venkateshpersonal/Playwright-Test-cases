@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="ifa.IFaTC50">
+        <methods>
+          <include name="Assign_Task_To_Lead_Tasktype4"/>
+        </methods>
+      </class> <!-- ifa.IFaTC50 -->
+      <class name="ifa.IfaTC20">
+        <methods>
+          <include name="MOM_Under_Lead"/>
+        </methods>
+      </class> <!-- ifa.IfaTC20 -->
+      <class name="ifa.IfaTC33">
+        <methods>
+          <include name="Dashboarad_2tag"/>
+        </methods>
+      </class> <!-- ifa.IfaTC33 -->
+      <class name="ifa.IfaTC34">
+        <methods>
+          <include name="Dashboarad_Tag3"/>
+        </methods>
+      </class> <!-- ifa.IfaTC34 -->
+      <class name="ifa.IfaTC19">
+        <methods>
+          <include name="Laad_MOM"/>
+        </methods>
+      </class> <!-- ifa.IfaTC19 -->
+      <class name="ifa.IfaTC35">
+        <methods>
+          <include name="Dashboarad_Tag4"/>
+        </methods>
+      </class> <!-- ifa.IfaTC35 -->
+      <class name="ifa.IfaTC8">
+        <methods>
+          <include name="Sales_Pipeline"/>
+        </methods>
+      </class> <!-- ifa.IfaTC8 -->
+      <class name="ifa.IfaTC29">
+        <methods>
+          <include name="Signature_Button_Enable"/>
+        </methods>
+      </class> <!-- ifa.IfaTC29 -->
+      <class name="ifa.IfaTC16">
+        <methods>
+          <include name="task_Under_Lead"/>
+        </methods>
+      </class> <!-- ifa.IfaTC16 -->
+      <class name="ifa.IfaTC6">
+        <methods>
+          <include name="Lead_Creation"/>
+        </methods>
+      </class> <!-- ifa.IfaTC6 -->
+      <class name="ifa.IfaTC24">
+        <methods>
+          <include name="Logo_Customization"/>
+        </methods>
+      </class> <!-- ifa.IfaTC24 -->
+      <class name="ifa.IfaTC32">
+        <methods>
+          <include name="Dashboarad_Tag1"/>
+        </methods>
+      </class> <!-- ifa.IfaTC32 -->
+      <class name="ifa.IfaTC7">
+        <methods>
+          <include name="Add_Task"/>
+        </methods>
+      </class> <!-- ifa.IfaTC7 -->
+      <class name="ifa.IfaTC18">
+        <methods>
+          <include name="Meeting_Lead"/>
+        </methods>
+      </class> <!-- ifa.IfaTC18 -->
+      <class name="ifa.IfaTC10">
+        <methods>
+          <include name="Document_Download"/>
+        </methods>
+      </class> <!-- ifa.IfaTC10 -->
+      <class name="ifa.IfaTC9">
+        <methods>
+          <include name="Document_Upload"/>
+        </methods>
+      </class> <!-- ifa.IfaTC9 -->
+      <class name="ifa.IfaTC21">
+        <methods>
+          <include name="TaskPriorityLow"/>
+        </methods>
+      </class> <!-- ifa.IfaTC21 -->
+      <class name="ifa.IfaTC48">
+        <methods>
+          <include name="Assign_Task_To_Lead_Tasktype2"/>
+        </methods>
+      </class> <!-- ifa.IfaTC48 -->
+      <class name="ifa.IfaTC49">
+        <methods>
+          <include name="Assign_Task_To_Lead_Tasktype3_Reminder"/>
+        </methods>
+      </class> <!-- ifa.IfaTC49 -->
+      <class name="ifa.IfaTC30">
+        <methods>
+          <include name="Taskstatus_Inprogress"/>
+        </methods>
+      </class> <!-- ifa.IfaTC30 -->
+      <class name="ifa.IfaTC17">
+        <methods>
+          <include name="Document_Upload_fromLead"/>
+        </methods>
+      </class> <!-- ifa.IfaTC17 -->
+      <class name="ifa.IfaTC61">
+        <methods>
+          <include name="Logo_Customization"/>
+        </methods>
+      </class> <!-- ifa.IfaTC61 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

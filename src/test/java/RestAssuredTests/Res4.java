@@ -1,0 +1,27 @@
+package RestAssuredTests;
+
+import org.testng.annotations.Test;
+import static io.restassured.RestAssured.given;
+
+import java.net.http.HttpRequest;
+
+public class Res4 {
+
+	
+	@Test
+	public void main()
+	{
+		
+		given()
+		.headers("Authorization", "Bearer eyJraWQiOiJ1OFc5RTM0MllCZytyR0IwXC9TdThYXC93alVaT25zNlN3dEU5R0t3MGJSYlU9IiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJkMWEzZGQ1YS03MDIxLTcwNjktYzk0Ni1jYjNkZTZlMWUzNTAiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiaXNzIjoiaHR0cHM6XC9cL2NvZ25pdG8taWRwLmFwLXNvdXRoLTEuYW1hem9uYXdzLmNvbVwvYXAtc291dGgtMV9ZeWdlV3g4ekQiLCJjdXN0b206b3JnX2lkIjoiYjUzZWQyNjgtNjRiOC00ZWU5LThkN2QtYjNmMGM5Yjc2MmFlIiwiY29nbml0bzp1c2VybmFtZSI6ImQxYTNkZDVhLTcwMjEtNzA2OS1jOTQ2LWNiM2RlNmUxZTM1MCIsImN1c3RvbTpSb2xlIjoiQWRtaW4iLCJnaXZlbl9uYW1lIjoiVmVua2F0ZXNoIiwiYXVkIjoiMXBuazFzMmE0bnFmbzAwc2U1NHFxcDE2NXMiLCJldmVudF9pZCI6ImJmZDFkZmIxLTljYjAtNGZlZi1iMThlLTIzNDllMzQwYzdhOCIsInRva2VuX3VzZSI6ImlkIiwiYXV0aF90aW1lIjoxNzY5MDAxMTUzLCJwaG9uZV9udW1iZXIiOiIrOTE5NDQ5OTUwNzk5IiwiZXhwIjoxNzY5MDIyNzUzLCJpYXQiOjE3NjkwMDExNTMsImZhbWlseV9uYW1lIjoiUHJhc2FkIEQgUiIsImVtYWlsIjoidmVua2F0ZXNoLnByYXNhZEB0ZWNoY2Fub3B5LmNvbSJ9.KZfAbbivOiD8oHONk9TOlLV-2vEg1Jx1XmxlAEpB0O75sUyu_PtRCPcGGVEwFIdZcCMlyV2FZPmyYV-nu62YII-bQhnGPRIn7XKWDSkvQE0X7JNAEcgY9Y0-1mwPE7sJFo3RktFP-6qHYq6TH6Jjuw37kdsG-MskjWEQW2BKTGPDFSX5jxjrZJd7L46e7OPyavB_kaOm_KK9hpjiDSl6GEFbrQXPgaXW8sQD4Gnzt_QEvwCEu5WPc_lkueIzdQI70Pi-iFkSkcdwksr0X9YofQEBbogEp-gvglx5nsFSBPNm_g1pCyeXO7VgGCAwrz-7qzprm2BnPSvV0dC4oD8YuQ")
+		
+		.when()
+		 .get("https://serviceqa.ifaclick.com/v1/profileDocument?orgId=b53ed268-64b8-4ee9-8d7d-b3f0c9b762ae&page=1&limit=10")
+		 
+		 .then()
+		 .statusCode(200)
+		 .log().all();
+		
+	
+	}
+}

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Failed suite [SuiteTestParallell]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="IFA.IfaTC24">
+        <methods>
+          <include name="Tag_Customization"/>
+        </methods>
+      </class> <!-- IFA.IfaTC24 -->
+      <class name="IFA.IfaTC16">
+        <methods>
+          <include name="main"/>
+        </methods>
+      </class> <!-- IFA.IfaTC16 -->
+      <class name="IFA.IfaTC19">
+        <methods>
+          <include name="Laad_MOM"/>
+        </methods>
+      </class> <!-- IFA.IfaTC19 -->
+      <class name="IFA.IfaTC8">
+        <methods>
+          <include name="Sales_Pipeline"/>
+        </methods>
+      </class> <!-- IFA.IfaTC8 -->
+      <class name="IFA.IfaTC10">
+        <methods>
+          <include name="Document_Download"/>
+        </methods>
+      </class> <!-- IFA.IfaTC10 -->
+      <class name="IFA.IfaTC7">
+        <methods>
+          <include name="Add_Task"/>
+        </methods>
+      </class> <!-- IFA.IfaTC7 -->
+      <class name="IFA.IfaTC17">
+        <methods>
+          <include name="Document_Upload_fromLead"/>
+        </methods>
+      </class> <!-- IFA.IfaTC17 -->
+      <class name="IFA.IfaTC9">
+        <methods>
+          <include name="Document_Upload"/>
+        </methods>
+      </class> <!-- IFA.IfaTC9 -->
+      <class name="IFA.IfaTC18">
+        <methods>
+          <include name="Meeting_Lead"/>
+        </methods>
+      </class> <!-- IFA.IfaTC18 -->
+      <class name="IFA.IfaTC20">
+        <methods>
+          <include name="main"/>
+        </methods>
+      </class> <!-- IFA.IfaTC20 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [SuiteTestParallell] -->

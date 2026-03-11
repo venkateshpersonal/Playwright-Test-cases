@@ -1,5 +1,6 @@
 package Booking_Form_Test;
 
+import org.testng.annotations.Test;
 import java.time.Duration;
 import java.util.concurrent.TimeUnit;
 
@@ -67,6 +68,8 @@ public class BF_Testcases {
 		driver.navigate().back();
 		driver.close();
 
+		
+		
 	}
 
 

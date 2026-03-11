@@ -13,9 +13,12 @@
   <groups>
   <run>
   <include name="Sanity"></include>
-  </run></groups>
+  </run>
+  </groups>
     <classes>
       <class name="Work_Order_Test.WO_Testcases"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
+
+
