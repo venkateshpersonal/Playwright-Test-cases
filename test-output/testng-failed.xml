@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Tests.AllLinks">
+      <class name="Playwright_Tests.AplayAlertPopupOnDialog">
         <methods>
           <include name="main"/>
         </methods>
-      </class> <!-- Tests.AllLinks -->
+      </class> <!-- Playwright_Tests.AplayAlertPopupOnDialog -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

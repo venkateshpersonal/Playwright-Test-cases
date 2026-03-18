@@ -3,28 +3,37 @@ package Work_Order_Test;
 import java.util.LinkedHashMap;
 import java.util.Map.Entry;
 
-public class InteQ {
+ class Studentss {
 	
+	
+		
+		private String name ="ajay";
+		
+		public String getName()
+		{
+			return name;
+		}
+		
+		public void setname(String name)
+		{
+			this.name=name;
+
+	}
+		
+		
+
+}
+
+ class InteQ
+{
 	
 	public static void main(String[] args) {
 		
-		String s="automation";
+		Studentss st=new Studentss();
 		
+		st.setname("Virat");
 		
-		char[]arr=s.toCharArray();
+		System.out.println(st.getName());
 		
-		LinkedHashMap<Character, Integer> map = new LinkedHashMap<>();
-		
-		for(char x:arr)
-		{
-			
-			map.put(x, map.getOrDefault(x, 0)+1);
-		}
-		
-		for(Entry<Character, Integer> Entry:map.entrySet())
-		{
-			System.out.println(Entry.getKey()+"-"+Entry.getValue());
-		}
 	}
-
 }

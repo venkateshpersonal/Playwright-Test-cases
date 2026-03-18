@@ -10,7 +10,7 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class AlertNPopup {
 	
-	@Test
+	@Test(groups= {"smoke"})
 	public void main() throws InterruptedException
 	
 	{

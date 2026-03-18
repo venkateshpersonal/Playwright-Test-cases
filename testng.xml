@@ -1,38 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+
 <suite name="Suite">
   <test thread-count="5" name="Test">
+  
+  <groups>
+  <run>
+  <include name="smoke"/>
+  
+ <include name="integration"/>
+  </run>
+  </groups>
+  
+  
     <classes>
-      <class name="Tests.ScrollTospecific"/>
-      <class name="Tests.Exceldata3"/>
-      <class name="Tests.AlertNPopup"/>
-      <class name="Tests.Sample1"/>
-      <class name="Tests.DynamicWithNSEWebsite"/>
-      <class name="Tests.DynamicXpathByIndex"/>
-      <class name="Tests.GetCooki"/>
-      <class name="Tests.GetCookies"/>
-      <class name="Tests.DynamicFullColumndata"/>
-      <class name="Tests.GetWindowHandles"/>
-      <class name="Tests.Exceldata"/>
-      <class name="Tests.Frame1"/>
-      <class name="Tests.Frame2"/>
-      <class name="Tests.Dropdown"/>
-      <class name="Tests.BrokenLinks"/>
-      <class name="Tests.DynamicFullRowData"/>
-      <class name="Tests.Dynamic4"/>
-      <class name="Tests.Dynamic3"/>
-      <class name="Tests.GetWindowhandle"/>
-      <class name="Tests.ExcelData2"/>
-      <class name="Tests.Class1"/>
-      <class name="Tests.ScrollingScript"/>
-      <class name="Tests.ButtonColor"/>
-      <class name="Tests.DynamicValueAmazon"/>
-      <class name="Tests.AllLinks"/>
-      <class name="Tests.Dynamicjava2"/>
-      <class name="Tests.Dyanmic"/>
-      <class name="Tests.DynamicNSEAlldataFromRow"/>
-      <class name="Tests.DynamicNSESpecificColumn"/>
-      <class name="Tests.ExcelDatawriteData"/>
+      <class name="GroupTestNG.TestCase1"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

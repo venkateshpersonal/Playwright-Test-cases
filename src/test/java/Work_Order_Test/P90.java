@@ -1,5 +1,6 @@
 package Work_Order_Test;
 
+import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.Map.Entry;
 
@@ -10,37 +11,35 @@ public class P90 {
 	public static void main(String[] args) {
 		
 		
-		String s="i am a tester i am not a manula tester i am an automation tester";
+		String s1="silent";
+		String s2="listen";
 		
-		String[] arr = s.split(" ");
-		
-		
-		
-		LinkedHashMap<String, Integer> map = new LinkedHashMap<>();
-				
-		
-		for(String x:arr)
-			
-			
-		{
-			map.put(x, map.getOrDefault(x, 0)+1);
-		}
-				
-		for(Entry<String, Integer> dataEntry:map.entrySet())
-			
+		if(s1.length()!=s2.length())
 		{
 			
-			//System.out.println(dataEntry.getKey()+"-"+dataEntry.getValue());
-			
-			
-			if(dataEntry.getValue()>1)
-				
-			{
-				
-				System.out.println(dataEntry.getKey());
-			}
-			
-			
+			System.out.println("not anagram");
 		}
+
+		
+		char arr1[]=s1.toCharArray();
+		
+		char[]arr2=s2.toCharArray();
+		
+		Arrays.sort(arr1);
+		Arrays.sort(arr2);
+		
+		
+		if(Arrays.equals(arr1, arr2))
+		{
+			System.out.println("it is an anagram");
+		}
+		
+		else
+		{
+			
+			System.out.println("not an anagram");
+		}
+		
+		
 	}
 }
